@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the Smashy menu — burgers, sides and drinks.">
+  <title>Our Menu | Smashy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Paytone+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="Smashy home"><span class="logo-mark">S</span>smashy<span class="logo-dot">.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="menu.html">Our Menu</a>
+      <a class="nav-cta" href="#menu-items">Order now <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="menu-hero">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> MADE TO MAKE YOU SMILE</p>
+      <h1>Good food.<br><span>Great mood.</span></h1>
+      <p>Pick your favourite, bring your appetite and let the good times roll.</p>
+      <div class="menu-hero-sticker">THE<br>SMASHY<br>MENU ✳</div>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu-items">
+      <div class="menu-heading">
+        <div><p class="eyebrow">THE GOOD STUFF</p><h2>Our <span>menu.</span></h2></div>
+        <p class="menu-hint">A few of our all-time favourites.<br><small>Prices are sample prices in BDT for this student project.</small></p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="food-card">
+          <div class="food-photo"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=85" alt="Smashy classic cheeseburger"><span class="food-tag">BESTSELLER</span></div>
+          <div class="food-info"><div><h3>Smashy Classic</h3><p>Beef patty, cheese, lettuce & Smashy sauce.</p></div><strong>৳ 320</strong></div>
+          <button class="add-button" data-item="Smashy Classic">Add to order <span>+</span></button>
+        </article>
+        <article class="food-card">
+          <div class="food-photo"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=85" alt="Double cheeseburger"><span class="food-tag tag-pink">EXTRA CHEESY</span></div>
+          <div class="food-info"><div><h3>Double Trouble</h3><p>Two juicy patties, double cheese, big flavour.</p></div><strong>৳ 450</strong></div>
+          <button class="add-button" data-item="Double Trouble">Add to order <span>+</span></button>
+        </article>
+        <article class="food-card">
+          <div class="food-photo"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=85" alt="Crispy golden french fries"><span class="food-tag tag-green">CRUNCH TIME</span></div>
+          <div class="food-info"><div><h3>Golden Fries</h3><p>Crispy, golden and sprinkled with our seasoning.</p></div><strong>৳ 150</strong></div>
+          <button class="add-button" data-item="Golden Fries">Add to order <span>+</span></button>
+        </article>
+        <article class="food-card">
+          <div class="food-photo"><img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=800&q=85" alt="Crispy chicken burger"><span class="food-tag tag-pink">CRISPY PICK</span></div>
+          <div class="food-info"><div><h3>Chicken Crunch</h3><p>Crispy chicken, fresh lettuce & creamy mayo.</p></div><strong>৳ 290</strong></div>
+          <button class="add-button" data-item="Chicken Crunch">Add to order <span>+</span></button>
+        </article>
+        <article class="food-card">
+          <div class="food-photo"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=85" alt="Chocolate milkshake"><span class="food-tag tag-green">SWEET SIP</span></div>
+          <div class="food-info"><div><h3>Choco Shake</h3><p>Cool, creamy chocolate happiness.</p></div><strong>৳ 180</strong></div>
+          <button class="add-button" data-item="Choco Shake">Add to order <span>+</span></button>
+        </article>
+        <article class="food-card">
+          <div class="food-photo"><img src="https://images.unsplash.com/photo-1437418747212-8d9709afab22?auto=format&fit=crop&w=800&q=85" alt="Cold refreshing drink"><span class="food-tag">COOL DOWN</span></div>
+          <div class="food-info"><div><h3>Chill Lemonade</h3><p>A refreshing lemon drink to complete your meal.</p></div><strong>৳ 120</strong></div>
+          <button class="add-button" data-item="Chill Lemonade">Add to order <span>+</span></button>
+        </article>
+      </div>
+      <p class="order-message" id="order-message" role="status" aria-live="polite">Your order is empty. Choose something delicious!</p>
+    </section>
+
+    <section class="menu-bottom">
+      <p>HUNGRY YET?</p><h2>Good things<br>are <span>one bite away.</span></h2>
+      <a class="button button-dark" href="index.html">Back to home <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="logo footer-logo" href="index.html"><span class="logo-mark">S</span>smashy<span class="logo-dot">.</span></a>
+    <p>Burgers, fries & good vibes. Made for happy moments.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> Smashy Restaurant</span><span>Made with ♥ and extra cheese.</span></div>
+  </footer>
+</body>
+</html>
