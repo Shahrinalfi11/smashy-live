@@ -1,12 +1,9 @@
-// Smashy website interactions
 
-// Show the current year in the footer.
 const yearElement = document.getElementById("year");
 if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
 }
 
-// Open and close the mobile navigation menu.
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
@@ -18,8 +15,6 @@ if (menuToggle && navLinks) {
   });
 }
 
-// A small demo order counter for the menu page.
-// This is only a front-end demonstration; it does not send a real order.
 const addButtons = document.querySelectorAll(".add-button");
 const orderMessage = document.getElementById("order-message");
 const selectedItems = [];
